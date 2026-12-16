@@ -1,0 +1,7 @@
+Pillow>=9.5.0,<11.0.0
+PyMuPDF>=1.22.0,<1.25.0
+opencv-python-headless>=4.7.0,<4.11.0
+numpy>=1.21.0,<1.25.0
+pywin32>=304
+tkinterdnd2>=0.3.0
+pyinstaller>=5.13.0,<6.11.0
